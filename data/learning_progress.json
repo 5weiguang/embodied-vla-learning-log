@@ -1,12 +1,12 @@
 {
   "source": "README.md#文献与笔记",
   "scope": "guided_reading_only",
-  "total": 35,
+  "total": 53,
   "with_notes": 33,
   "counts": {
     "已读完": 9,
     "阅读中": 1,
-    "待读": 25
+    "待读": 43
   },
   "papers": [
     {
@@ -357,6 +357,186 @@
       "state": "待读",
       "note": "[导读](notes/papers/新增10篇论文导读_2026-11-10.md)",
       "source": "[论文](https://arxiv.org/abs/2402.15391)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "3D Diffusion Policy",
+      "year": "2024",
+      "category": "三维模仿学习",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://arxiv.org/abs/2403.03954)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "Equivariant Diffusion Policy",
+      "year": "2024预印本",
+      "category": "等变模仿学习",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://arxiv.org/abs/2407.01812)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "Deep Networks for Few-Shot Manipulation Learning from Scratch",
+      "year": "2025",
+      "category": "少样本机器人操作",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://doi.org/10.1016/j.robot.2025.105056)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "ControlVLA",
+      "year": "2025",
+      "category": "VLA 少样本适配",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://proceedings.mlr.press/v305/li25c.html)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "RoCoDA",
+      "year": "2024预印本",
+      "category": "因果数据增强",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://arxiv.org/abs/2411.16959)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "DemoGen",
+      "year": "2025",
+      "category": "示范数据生成",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://roboticsproceedings.org/rss21/p157.html)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "D-CODA",
+      "year": "2025",
+      "category": "双臂数据增强",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://proceedings.mlr.press/v305/liu25f.html)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "SART",
+      "year": "2026",
+      "category": "轨迹增强",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://doi.org/10.1080/01691864.2026.2631642)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "Action Chunking and Data Augmentation Yield Exponential Improvements in Behavior Cloning",
+      "year": "2026",
+      "category": "模仿学习理论",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cd96cb9a239c37b39dbf34f3f5a4c56f-Abstract-Conference.html)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "CACTI",
+      "year": "2022–2023",
+      "category": "多任务模仿学习",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://cacti-framework.github.io/)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "Learning Force-Conditioned Visuomotor Diffusion Policy",
+      "year": "2025",
+      "category": "阶段感知增强 / 装配",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://www.sciencedirect.com/science/article/pii/S221384632500207X)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "RoVi-Aug",
+      "year": "2025",
+      "category": "视觉增强",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://proceedings.mlr.press/v270/chen25a.html)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "Depth-Augmented Diffusion Policy",
+      "year": "2026",
+      "category": "深度视觉模仿学习",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://doi.org/10.1038/s41598-026-62831-6)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "CIVIL",
+      "year": "2026",
+      "category": "模仿学习",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://link.springer.com/article/10.1007/s10514-026-10266-3)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "THE COLOSSEUM",
+      "year": "2024",
+      "category": "视觉鲁棒性评测",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://arxiv.org/abs/2402.08191)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "LIBERO-Plus",
+      "year": "2026",
+      "category": "VLA 鲁棒性评测",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "Diffusion Models for Robotic Manipulation: A Survey",
+      "year": "2025",
+      "category": "扩散模型综述",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1606247/full)",
+      "experiment": "未开始"
+    },
+    {
+      "id": "Diffusion Models in Robotics: A Comprehensive Review",
+      "year": "2026",
+      "category": "扩散模型综述",
+      "reading_status": "待读（候选）",
+      "state": "待读",
+      "note": "尚未建立",
+      "source": "[来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13657930/)",
       "experiment": "未开始"
     }
   ]

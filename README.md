@@ -30,12 +30,14 @@
 | 两篇后续实践 | 本次无新模型运行；教学实验与本人复现待完成 | [对照与研究计划](notes/papers/Diffusion-Policy与pi0.5对照与研究计划.md) · [归档记录](weekly/2026-11-20.md) |
 | RT-1 代码 | 已学推理主线与动作编码；新增图片/文本输入实践；FiLM 零初始化尚待确认理解 | [源码导读](rt1/项目导读与学习路线.md) |
 | RT-1 实践 | 保留测试与单步推理记录；新增 50/100 步闭环仿真诊断，两次均未抓取成功 | [实验记录](experiments/RT-1/README.md) |
-| 文献整理 | 共 35 篇；已读完 9 篇，阅读中 1 篇，待读 25 篇 | [完整表格](#文献与笔记) · [原 13 篇目录](研/README.md) |
+| 文献整理 | 共 53 篇；已读完 9 篇，阅读中 1 篇，待读 43 篇 | [完整表格](#文献与笔记) · [原 13 篇目录](研/README.md) |
 
 没有将完整训练、真实语言指令理解或机器人任务成功率记为复现完成。
 RT-1 运行证据来自已有本地记录；Mini-RDT 的随包结果与本次辅助检查分别标注，具体见项目 README。辅助整理、问答学习与独立实践分别记录。
 
 ## 文献与笔记
+
+[少样本机器人学习与数据增强专题](notes/few-shot-robot-learning/README.md)收录 20 篇研究与 2 篇综述，含阅读优先级与研究问题。新增候选的年份和来源沿用专题清单，待逐篇核验。
 
 | 论文 | 年份 | 方向 | 阅读状态 | 笔记 | 原文 / 项目 | 实验记录 |
 |---|---|---|---|---|---|---|
@@ -74,10 +76,28 @@ RT-1 运行证据来自已有本地记录；Mini-RDT 的随包结果与本次辅
 | UniPi | 2023 | 视频规划与通用策略 | 待读（导读） | [导读](notes/papers/新增10篇论文导读_2026-11-10.md) | [论文](https://arxiv.org/abs/2302.00111) | 未开始 |
 | 3D-VLA | 2024 | 三维VLA与世界模型 | 待读（导读） | [导读](notes/papers/新增10篇论文导读_2026-11-10.md) | [论文](https://arxiv.org/abs/2403.09631) | 未开始 |
 | Genie | 2024 | 生成式世界模型 | 待读（导读） | [导读](notes/papers/新增10篇论文导读_2026-11-10.md) | [论文](https://arxiv.org/abs/2402.15391) | 未开始 |
+| 3D Diffusion Policy | 2024 | 三维模仿学习 | 待读（候选） | 尚未建立 | [来源](https://arxiv.org/abs/2403.03954) | 未开始 |
+| Equivariant Diffusion Policy | 2024预印本 | 等变模仿学习 | 待读（候选） | 尚未建立 | [来源](https://arxiv.org/abs/2407.01812) | 未开始 |
+| Deep Networks for Few-Shot Manipulation Learning from Scratch | 2025 | 少样本机器人操作 | 待读（候选） | 尚未建立 | [来源](https://doi.org/10.1016/j.robot.2025.105056) | 未开始 |
+| ControlVLA | 2025 | VLA 少样本适配 | 待读（候选） | 尚未建立 | [来源](https://proceedings.mlr.press/v305/li25c.html) | 未开始 |
+| RoCoDA | 2024预印本 | 因果数据增强 | 待读（候选） | 尚未建立 | [来源](https://arxiv.org/abs/2411.16959) | 未开始 |
+| DemoGen | 2025 | 示范数据生成 | 待读（候选） | 尚未建立 | [来源](https://roboticsproceedings.org/rss21/p157.html) | 未开始 |
+| D-CODA | 2025 | 双臂数据增强 | 待读（候选） | 尚未建立 | [来源](https://proceedings.mlr.press/v305/liu25f.html) | 未开始 |
+| SART | 2026 | 轨迹增强 | 待读（候选） | 尚未建立 | [来源](https://doi.org/10.1080/01691864.2026.2631642) | 未开始 |
+| Action Chunking and Data Augmentation Yield Exponential Improvements in Behavior Cloning | 2026 | 模仿学习理论 | 待读（候选） | 尚未建立 | [来源](https://proceedings.iclr.cc/paper_files/paper/2026/hash/cd96cb9a239c37b39dbf34f3f5a4c56f-Abstract-Conference.html) | 未开始 |
+| CACTI | 2022–2023 | 多任务模仿学习 | 待读（候选） | 尚未建立 | [来源](https://cacti-framework.github.io/) | 未开始 |
+| Learning Force-Conditioned Visuomotor Diffusion Policy | 2025 | 阶段感知增强 / 装配 | 待读（候选） | 尚未建立 | [来源](https://www.sciencedirect.com/science/article/pii/S221384632500207X) | 未开始 |
+| RoVi-Aug | 2025 | 视觉增强 | 待读（候选） | 尚未建立 | [来源](https://proceedings.mlr.press/v270/chen25a.html) | 未开始 |
+| Depth-Augmented Diffusion Policy | 2026 | 深度视觉模仿学习 | 待读（候选） | 尚未建立 | [来源](https://doi.org/10.1038/s41598-026-62831-6) | 未开始 |
+| CIVIL | 2026 | 模仿学习 | 待读（候选） | 尚未建立 | [来源](https://link.springer.com/article/10.1007/s10514-026-10266-3) | 未开始 |
+| THE COLOSSEUM | 2024 | 视觉鲁棒性评测 | 待读（候选） | 尚未建立 | [来源](https://arxiv.org/abs/2402.08191) | 未开始 |
+| LIBERO-Plus | 2026 | VLA 鲁棒性评测 | 待读（候选） | 尚未建立 | [来源](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html) | 未开始 |
+| Diffusion Models for Robotic Manipulation: A Survey | 2025 | 扩散模型综述 | 待读（候选） | 尚未建立 | [来源](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1606247/full) | 未开始 |
+| Diffusion Models in Robotics: A Comprehensive Review | 2026 | 扩散模型综述 | 待读（候选） | 尚未建立 | [来源](https://pmc.ncbi.nlm.nih.gov/articles/PMC13657930/) | 未开始 |
 
 
 <!-- learning-progress:start -->
-**共 35 篇：33 篇已有笔记或导读入口，2 篇候选；已读完 9 篇，阅读中 1 篇，待读 25 篇。**
+**共 53 篇：33 篇已有笔记或导读入口，20 篇候选；已读完 9 篇，阅读中 1 篇，待读 43 篇。**
 
 已读完名单：RT-1、RT-2、Open-X-Embodiment、Octo、OpenVLA、RDT-1B、pi0、FAST、pi0.5。统计口径是一轮引导阅读/讲解完成；独立掌握、答题与实验复现分别记录。
 
